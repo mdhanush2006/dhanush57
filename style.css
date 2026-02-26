@@ -1,0 +1,168 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    color: white;
+    overflow-x: hidden;
+    background: 
+        linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+        url('https://upload.wikimedia.org/wikipedia/commons/9/90/24701-nature-natural-beauty.jpg') 
+        center/cover no-repeat fixed;
+}
+
+/* Header */
+header {
+    position: fixed;
+    width: 100%;
+    padding: 20px 10%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(0,0,0,0.5);
+    backdrop-filter: blur(10px);
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    margin-left: 20px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #00f5ff;
+}
+
+/* Sections */
+.section {
+    min-height: 100vh;
+    padding: 120px 10%;
+    text-align: center;
+}
+
+.home {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    text-align: left;
+}
+
+.left {
+    flex: 1;
+}
+
+.left h1 {
+    font-size: 40px;
+}
+
+.left span {
+    color: #00f5ff;
+}
+
+.left p {
+    margin: 20px 0;
+    font-size: 18px;
+}
+
+.btn {
+    padding: 10px 25px;
+    background: #00f5ff;
+    color: black;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: white;
+}
+
+/* Card */
+.right {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.card {
+    background: rgba(255,255,255,0.1);
+    padding: 30px;
+    border-radius: 20px;
+    backdrop-filter: blur(15px);
+    box-shadow: 0 0 20px rgba(0,255,255,0.5);
+    animation: float 4s ease-in-out infinite;
+}
+
+/* Floating animation */
+@keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-15px); }
+}
+
+/* Glass Sections */
+.glass {
+    background: rgba(0,0,0,0.5);
+    margin: 40px auto;
+    border-radius: 20px;
+    backdrop-filter: blur(10px);
+    max-width: 900px;
+    padding: 60px 30px;
+}
+
+.skills {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.skills span {
+    padding: 10px 20px;
+    background: #00f5ff;
+    color: black;
+    border-radius: 20px;
+    font-weight: bold;
+}
+
+ul {
+    list-style: none;
+    margin-top: 20px;
+}
+
+ul li {
+    margin: 10px 0;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: rgba(0,0,0,0.7);
+    font-size: 14px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .home {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .left, .right {
+        margin-bottom: 30px;
+    }
+}
